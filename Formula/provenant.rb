@@ -5,23 +5,23 @@ class Provenant < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getprovenant/provenant/releases/download/v1.0.18/provenant-macos-aarch64.tar.gz"
-      sha256 "46478667af9ed8c51e6ea4dd15ff1eb9256360fd94cd2af902eb20575696bd67"
+      url "https://github.com/getprovenant/provenant/releases/download/v1.0.19/provenant-macos-aarch64.tar.gz"
+      sha256 "feb6e2f5b58d75b630739455ca3aa8c2899918d5ba97c777b81181681ef0513a"
     end
     on_intel do
-      url "https://github.com/getprovenant/provenant/releases/download/v1.0.18/provenant-macos-x86_64.tar.gz"
-      sha256 "40cae99efd52aa6f12acdfc4dc26ac043823876f3c715a02959ccd29af353c1b"
+      url "https://github.com/getprovenant/provenant/releases/download/v1.0.19/provenant-macos-x86_64.tar.gz"
+      sha256 "7e27d737b89ac57b8d163b5e19d2d4c6d47fbe67da2bd8ee0929475536245113"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getprovenant/provenant/releases/download/v1.0.18/provenant-linux-aarch64.tar.gz"
-      sha256 "bee9ebf47a77638e87e54ab4a60a4c4455b3573d7c8d6e1da2d1cb17fddc8066"
+      url "https://github.com/getprovenant/provenant/releases/download/v1.0.19/provenant-linux-aarch64.tar.gz"
+      sha256 "0777062cae05ba547a680d69981aac361c5bb14c8f41eedbfe58f085decd4e25"
     end
     on_intel do
-      url "https://github.com/getprovenant/provenant/releases/download/v1.0.18/provenant-linux-x86_64.tar.gz"
-      sha256 "c89e47d1cd069721b298de1fee3c83f8d5d78d0041d48666339f6482d9b42cc4"
+      url "https://github.com/getprovenant/provenant/releases/download/v1.0.19/provenant-linux-x86_64.tar.gz"
+      sha256 "7ff0fffe1d3560be33856c13fba9286b8a2fdaf70b56761b0b3a69cc1edcba6d"
     end
   end
 
